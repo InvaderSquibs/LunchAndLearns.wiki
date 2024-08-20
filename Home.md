@@ -7,8 +7,8 @@ To build my understanding and ability of the tools used by me and those in my pr
 Each day I'll study a topic for lunch and write down my thoughts and ideas about it. My hypothesis is simply that reading and thinking about these topics will improve my understanding even without having a specific goal in mind. I will split up the types of learning in major categories but will pick specific details on my own.
 
 ## Categories:
-Tools
-Data Analytics
-ML
-Architecture
-Software Engineering
+Tools/n
+Data Analytics/n
+ML/n
+Architecture/n
+Software Engineering/n
